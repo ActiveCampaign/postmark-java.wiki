@@ -1,9 +1,9 @@
-# General information
+## General information
 
 * About the library
 * Getting started
 
-# Overview
+## Overview
 
 * Email
 * Bounces
