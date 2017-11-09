@@ -14,7 +14,7 @@
 * Domains
 * Sender Signatures
 * Stats
-* Triggers Tags
+* [Trigger Tags](https://github.com/wildbit/postmark-java/wiki/Trigger-Tags)
 * Triggers Inbound Rules
 * Troubleshooting
 
