@@ -1,34 +1,37 @@
 ``` java
-// delivery stats
+// retrieve delivery stats
 DeliveryStats deliveryStats = client.getDeliveryStats();
-System.out.println(deliveryStats.getBounces().get(0).getName());
-System.out.println("\n\n");
+deliveryStats.getBounces().get(0).getName();
 ``` 
 ``` java
-// bounce list
+// retrieve a list of bounces
 Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
-System.out.println(bounces.getBounces().get(0).getBouncedAt());
+bounces.getBounces().get(0).getBouncedAt();
 ```
 
 ``` java
-// bounce ID
+
+// retrieve first bounce from bounce list and it's id
+Bounces bounces client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
+Integer bounceId = bounces.getBounces().get(0).getId()
+
+// retrieve a single bounce by bounce ID
 Bounce bounce = client.getBounce(bounceId);
 System.out.println(bounce.getDescription());
 ```
 
-// bounce ID dump
-System.out.println("BOUNCE DUMP");
+``` java
+// retrieve a single bounce dump
 BounceDump bounceDump = client.getBounceDump(bounceId);
 ```
 
 ``` java
-// bounce ID activate
-String bounceActivate = client.activateBounce(bounceId);
-System.out.println(bounceActivate);
+// activate a single bounce message
+client.activateBounce(bounceId);
 ```
 
 ``` java
-// bounce tags
+// retrieve a list of all bounce tags
 ArrayList<String> bounceTags = client.getBounceTags();
 System.out.println(bounceTags);
 ```
