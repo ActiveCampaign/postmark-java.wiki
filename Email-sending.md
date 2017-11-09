@@ -40,10 +40,16 @@ client.deliverMessage(message);
 
 ## Sending a message with link tracking enabled
 
+Setting up link tracking is easy. All you need to to is set the message to track links with setting tracking type to: 
+
+* Html
+* Text
+* HtmlAndText
+
+This will allow Postmark to track emails in text, html body of your message or both.
+
 ``` java
 Message message = new Message("from@example.com", "chris@example.com", "Hello Postmark!", htmlBody);
-
-// set tracking type, it can be Message.TRACK_LINKS.Html, Message.TRACK_LINKS.Html or Message.TRACK_LINKS.HtmlAndText
 message.setTrackLinks(Message.TRACK_LINKS.HtmlAndText);
 client.deliverMessage(message);
 ``` 
