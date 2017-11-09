@@ -14,6 +14,7 @@
 * Domains
 * Sender Signatures
 * Stats
-* Triggers
+* Triggers: Tags
+* Triggers: Inbound Rules
 * Troubleshooting
 
