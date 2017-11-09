@@ -15,4 +15,5 @@
 * Sender Signatures
 * Stats
 * Triggers
+* Troubleshooting
 
