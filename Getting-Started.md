@@ -12,6 +12,6 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 
 Sending email with Postmark is super easy, check out the following code example.
 
-`ApiClient client = Postmark.getApiClient(<server token>);
-Message message = new Message(<sender signature>, "igor@example.com", "Hello from Postmark!", "Hello message body");
-MessageResponse response = client.deliverMessage(message);`
+> ApiClient client = Postmark.getApiClient(<server token>);
+> Message message = new Message(<sender signature>, "igor@example.com", "Hello from Postmark!", "Hello message body");
+> MessageResponse response = client.deliverMessage(message);
