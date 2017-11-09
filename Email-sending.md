@@ -42,6 +42,8 @@ client.deliverMessage(message);
 
 ``` java
 Message message = new Message("from@example.com", "chris@example.com", "Hello Postmark!", htmlBody);
+
+// set tracking type, it can be Message.TRACK_LINKS.Html, Message.TRACK_LINKS.Html or Message.TRACK_LINKS.HtmlAndText
 message.setTrackLinks(Message.TRACK_LINKS.HtmlAndText);
 client.deliverMessage(message);
 ``` 
