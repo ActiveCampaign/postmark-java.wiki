@@ -6,7 +6,7 @@
 ## Overview
 
 * [Email sending](https://github.com/wildbit/postmark-java/wiki/Email-sending)
-* Bounces
+* [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
 * Templates
 * Server
 * Servers
