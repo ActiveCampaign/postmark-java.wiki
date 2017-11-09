@@ -22,7 +22,7 @@ System.out.println(response.getMessage());
 ## Sending a message with tag
 
 ``` java
-Message message = new Message("from@example.com", "chris@example.com", "Hello Postmark! with tag", "Hello body");
+Message message = new Message("from@example.com", "chris@example.com", "Hello from Postmark! with tag", "Hello body");
 message.setTag("testTag");
 client.deliverMessage(message);
 ```
@@ -49,9 +49,40 @@ Setting up link tracking is easy. All you need to to is set the message to track
 This will allow Postmark to track emails in text, html body of your message or both.
 
 ``` java
-Message message = new Message("from@example.com", "chris@example.com", "Hello Postmark!", htmlBody);
+Message message = new Message("from@example.com", "chris@example.com", "Hello from Postmark!", htmlBody);
 message.setTrackLinks(Message.TRACK_LINKS.HtmlAndText);
 client.deliverMessage(message);
 ``` 
 
+## Sending a message with attachments
+
+In order to send emails with attachments, all you need to do is specify a path where your attachment can be found. Everything else will be handled by the library.
+
+``` java
+// Deliver message with attachments
+message = new Message("from@example.com", "natalie@example.com", "Hello from Postmark with attachment", "Hello body");
+message.addAttachment("/Path/To/Your/File/file.pdf");
+client.deliverMessage(message);
+```
+
+## Sending a message with custom headers
+
+Library allows you to simply specify custom headers which you would like to be sent in your email message.
+Postmark library allows you to specify headers by either passing an Array of all your headers, or by simply adding to your message a key, value pair which identifies your custom header.
+
+Check out the code example, which uses both options to add custom headers.
+
+``` java
+// create email message
+Message message = new Message("from@example.com", "nick@example.com", "Hello from Postmark with custom headers", "Hello body");
+
+// set headers
+ArrayList<Header> headers = new ArrayList<>();
+headers.add(new Header("TEST", "CUSTOM HEADER"));
+message.setHeaders(headers);
+message.addHeader("TEST2", "CUSTOM HEADER2");
+
+// Deliver message with custom headers
+client.deliverMessage(message);
+``` 
        
