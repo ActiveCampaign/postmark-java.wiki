@@ -1,7 +1,7 @@
 ## General information
 
 * [Overview](https://github.com/wildbit/postmark-java/wiki)
-* Getting started
+* [Getting started](https://github.com/wildbit/postmark-java/wiki/Getting-Started)
 
 ## Overview
 
