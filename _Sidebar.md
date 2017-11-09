@@ -3,7 +3,7 @@
 * [Overview](https://github.com/wildbit/postmark-java/wiki)
 * [Getting started](https://github.com/wildbit/postmark-java/wiki/Getting-Started)
 
-## Overview
+## API overview
 
 * [Email sending](https://github.com/wildbit/postmark-java/wiki/Email-sending)
 * [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
