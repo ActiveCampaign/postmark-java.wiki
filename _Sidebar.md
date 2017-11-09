@@ -1,4 +1,4 @@
-General info
+**General information**
 
-* one
+* Getting started
 * two
