@@ -9,3 +9,9 @@ Account API token is needed only for admins, for managing account details like d
 To read more about tokens, check out our [developer docs](https://postmarkapp.com/developer/api/overview#authentication).
 
 ### Sending your first email
+
+Sending email with Postmark is super easy, check out the following code example.
+
+`ApiClient client = Postmark.getApiClient(<server token>);`
+`Message message = new Message(<sender signature>, "igor@example.com", "Hello from Postmark!", "Hello message body");`
+`MessageResponse response = client.deliverMessage(message);`
