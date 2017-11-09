@@ -1,4 +1,4 @@
-Getting started with Postmark is very easy. In order to start using full potential of Postmark API, you will need to:
+Getting started with [Postmark](https://postmarkapp.com/) is very easy. In order to start using full potential of Postmark API, you will need to:
 
 * [Signup for a new account](https://account.postmarkapp.com/sign_up)
 * Retrieve a **Server API token**, from one of the servers you created in your account
@@ -10,7 +10,7 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 
 ### Sending your first email
 
-Sending email with Postmark is super easy, check out the following code example.
+Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.
 
 ``` java
 ApiClient client = Postmark.getApiClient(<server token>);
@@ -20,4 +20,4 @@ MessageResponse response = client.deliverMessage(message);
 
 Please note that in in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
 
-Next, we will check out more advanced sending techniques and other API features. Check out our wiki pages for details.
+Next, we will check out more advanced sending techniques and other API features. Check out our wiki pages sidebar for details.
