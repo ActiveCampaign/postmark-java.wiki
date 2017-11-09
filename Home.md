@@ -1,1 +1,7 @@
-Welcome to the postmark-java wiki!
+About Postmark Java Library
+
+Postmark Java Library provides an easy to use Java library that will allow you to leverage the full power of the Postmark API.
+
+Getting Started:
+
+If you're new to Postmark, welcome! You can get started with the latest version of the client on our Getting Started wiki page.
