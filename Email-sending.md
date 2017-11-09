@@ -119,8 +119,8 @@ Message message = new Message("from@example.com", "andrew@example.com", "Hello f
 
 // set a simple list of recipients
 ArrayList<String> to = new ArrayList<>();
-to.add("igor@wildbit.com");
-to.add("ibalosh.testing@gmail.com");
+to.add("derek@example.com");
+to.add("matt@example.com");
 
 message.setTo(to);
 
