@@ -1,6 +1,6 @@
 ## General information
 
-* About the library
+* [Overview](https://github.com/wildbit/postmark-java/wiki)
 * Getting started
 
 ## Overview
