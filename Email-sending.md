@@ -85,4 +85,48 @@ message.addHeader("TEST2", "CUSTOM HEADER2");
 // Deliver message with custom headers
 client.deliverMessage(message);
 ``` 
+
+## Sending message to multiple recipients
+
+Posmark Java library allows you to specify in detail to which recipients you want to send emails. It allows you to specify recipient type (To:, Cc:, Bcc:) , and to specify full name or recipients too. Let's checkout some examples how to set them up.
+
+Sending email to recipients with full names included with email address:
+
+``` java
+// create email message
+Message message = new Message("from@example.com", "andrew@example.com", "Hello from Postmark!", "Hello body");
+
+// set recipients with full name by using Hash Maps
+HashMap<String, String> to = new HashMap<>();
+to.put("John Smith", "john@example.com");
+to.put("Milan Gornik", "milan@example.com");
+
+HashMap<String, String> cc = new HashMap<>();
+cc.put("Andrew Teken", "andrew@example.com");
+
+message.setTo(to);
+message.setCc(cc);
+
+// Deliver message with full name recipients
+client.deliverMessage(message);
+``` 
+
+Sending email to array of recipient email addresses.
+
+``` java
+// create email message
+Message message = new Message("from@example.com", "andrew@example.com", "Hello from Postmark!", "Hello body");
+
+// set a simple list of recipients
+ArrayList<String> to = new ArrayList<>();
+to.add("igor@wildbit.com");
+to.add("ibalosh.testing@gmail.com");
+
+message.setTo(to);
+
+// Deliver message with array of recipients
+client.deliverMessage(message);
+
+``` 
+
        
