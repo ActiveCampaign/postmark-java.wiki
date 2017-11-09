@@ -1,4 +1,4 @@
-About Postmark Java Library
+## About Postmark Java Library
 
 Postmark Java Library provides an easy to use Java library that will allow you to leverage the full power of the Postmark API.
 
