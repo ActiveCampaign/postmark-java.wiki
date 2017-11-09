@@ -129,4 +129,21 @@ client.deliverMessage(message);
 
 ``` 
 
+## Deliver email in batches
+
+Sometimes you would like to send many emails at once. Postmark allows you to do that by sending array of emails in batches. In order to do that, check out the following code example:
+
+``` java
+
+// create array of email messages
+ArrayList<Message> messages = new ArrayList<>();
+messages.add(new Message("from@example.com", "milan@example.com", "Hello from Postmark!", "Hello body"));
+messages.add(new Message("from@example.com", "artem@example.com", "Hello from Postmark again!", "Hello body"));
+
+// Deliver messages by batch
+ArrayList<MessageResponse> responses = client.deliverMessage(messages);
+``` 
+
+
+
        
