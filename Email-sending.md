@@ -3,6 +3,7 @@ With [Postmark](https://postmarkapp.com/) you can send email super easy. Before 
 To send a simple email, you do the following:
 
 ``` java
+
 String htmlBody = "<!DOCTYPE html><html><body>" +
 "<p>Hello<a href=\"http://www.google.com\">world</a></p></body></html>";
         
@@ -11,7 +12,9 @@ Message message = new Message("from@example.com", "john@example.com", "Hello fro
 message.setReplyTo("support@example.com");
 
 // Deliver a simple message
+ApiClient client = Postmark.getApiClient(<server token>);
 MessageResponse response = client.deliverMessage(message);
 System.out.println(response.getMessage());
 ```
-      
+
+In this simple example we sent an email and retrieved the response message.      
