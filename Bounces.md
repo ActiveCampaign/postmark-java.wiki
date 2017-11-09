@@ -1,3 +1,6 @@
+In order to manage bounces, there is many different options withing Postmark API client. 
+Check out the code examples on how to use the bounces API feature.
+
 ``` java
 // retrieve delivery stats
 DeliveryStats deliveryStats = client.getDeliveryStats();
