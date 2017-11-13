@@ -1,3 +1,10 @@
+For these API requests you will need to use a account API token. 
+Once you obtain it, you will need to use account API client.
+
+``` java
+AccountApiClient client = Postmark.getAccountApiClient(<account token>);
+```
+
 Get server by ID
 
 ``` java
