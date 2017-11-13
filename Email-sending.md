@@ -2,6 +2,13 @@ With [Postmark](https://postmarkapp.com/) you can send email super easy. Before 
 
 To send a simple email, all you need is to create a mail message object, retrieve Postmark API client and send the message. You can validate the message by validating result of MessageResponse class.
 
+For these API requests you will need to use a server API token. 
+Once you obtain it, you will need to use server API client.
+
+``` java
+ApiClient client = Postmark.getApiClient(<server token>);
+```
+
 ## Deliver a simple message
 
 ``` java
