@@ -10,7 +10,7 @@
 * [Templates](https://github.com/wildbit/postmark-java/wiki/Templates)
 * [Server](https://github.com/wildbit/postmark-java/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark-java/wiki/Servers)
-* Messages
+* [Messages](https://github.com/wildbit/postmark-java/wiki/Messages)
 * Domains
 * Sender Signatures
 * Stats
