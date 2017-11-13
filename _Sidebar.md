@@ -16,5 +16,5 @@
 * [Stats](https://github.com/wildbit/postmark-java/wiki/Stats)
 * [Trigger Tags](https://github.com/wildbit/postmark-java/wiki/Trigger-Tags)
 * [Trigger Inbound Rules](https://github.com/wildbit/postmark-java/wiki/Trigger-Inbound-Rules)
-* Troubleshooting
+* [Troubleshooting](https://github.com/wildbit/postmark-java/wiki/Troubleshooting)
 
