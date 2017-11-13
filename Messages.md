@@ -10,6 +10,8 @@ message.setReplyTo("igor+reply@example.com");
 MessageResponse response = client.deliverMessage(message);
 ``` 
 
+Deliver messages with tags.
+
 ``` java
 message = new Message("from@example.com", "igor@example.com", "Hello world with tag", "Hello body");
 message.setTag("testTag");
