@@ -1,4 +1,4 @@
-Sending email with Postmark is easy. All you need to do is create a message you plan to send and send it with API client.
+Retrieveing sent or processed email details is easy. All you need to do is create a message you plan to send and send it with API client.
 
 Here are couple of simple sending examples.
 
