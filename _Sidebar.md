@@ -11,7 +11,7 @@
 * [Server](https://github.com/wildbit/postmark-java/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark-java/wiki/Servers)
 * [Messages](https://github.com/wildbit/postmark-java/wiki/Messages)
-* Domains
+* [Domains](https://github.com/wildbit/postmark-java/wiki/Domains)
 * Sender Signatures
 * Stats
 * [Trigger Tags](https://github.com/wildbit/postmark-java/wiki/Trigger-Tags)
