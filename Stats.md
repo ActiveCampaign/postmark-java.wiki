@@ -1,5 +1,13 @@
 You can retrieve many different statistics by API. Here are couple of examples on how statistics retrieval can be used.
 
+For these API requests you will need to use a server API token. 
+Once you obtain it, you will need to use server API client.
+
+``` java
+ApiClient client = Postmark.getApiClient(<server token>);
+```
+
+
 Listing outbound statistics.
 
 ``` java
