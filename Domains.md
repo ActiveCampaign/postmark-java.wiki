@@ -1,10 +1,10 @@
 With API client you can easily manage all your account domains. Check out the examples of some of the API requests you can do with the library.
 
-For these API requests you will need to use a server API token. 
-Once you obtain it, you will need to use server API client.
+For these API requests you will need to use a account API token. 
+Once you obtain it, you will need to use account API client.
 
 ``` java
-ApiClient client = Postmark.getApiClient(<server token>);
+AccountApiClient client = Postmark.getAccountApiClient(<account token>);
 ```
 
 ``` java 
