@@ -1,32 +1,36 @@
-Inbound rules allow you to filter out email which is going to be processed. If it matches rules, it can be rejected.
+Postmark Java library allows you to easily retrieve Postmark [webhooks](https://postmarkapp.com/developer/webhooks/webhooks-overview) and convert these to objects you can use within your code.
 
-For these API requests you will need to use a server API token. 
-Once you obtain it, you will need to use server API client.
+In order to do that, we are going to share a simple example how to retrieve webhooks.
+
+To retrieve webhooks, you can use HttpClient within Postmark Java library.
 
 ``` java
-ApiClient client = Postmark.getApiClient(<server token>);
+HttpClient client = new HttpClient(new MultivaluedHashMap<>());
+HttpClient.ClientResponse response = client.execute(HttpClient.REQUEST_TYPES.GET, "http://webhooks-example.com");
 ```
 
+Once you retrieved the content, all you need is to convert that response to appropriate object.
 
-Create an inbound rule.
+Retrieve Bounce webhook:
 
 ``` java
-// create inbound rule
-InboundRuleResponse rule = client.createInboundRule("igor@example.com");
-Integer ruleId = rule.getId();
+BounceWebhook bounceWebhook = dataHandler.fromJson(response.getMessage(), BounceWebhook.class);
 ```
 
-List all inbound rules.
+Retrieve Delivery webhook:
 
 ``` java
-// list inbound rules
-InboundRules rules = client.getInboundRules(Parameters.init().build("offset",0).build("count",4));
-System.out.println(rules.getInboundRules().get(0).getRule());
+DeliveryWebhook deliveryWebhook = dataHandler.fromJson(response.getMessage(), DeliveryWebhook.class);
 ```
 
-Delete an inbound rule.
+Retrieve Open webhook:
 
 ``` java
-// delete inbound rule
-String response = client.deleteInboundRule(ruleId);
+OpenWebhook openWebhook = dataHandler.fromJson(response.getMessage(), OpenWebhook.class);
+```
+
+Retrieve Click webhook:
+
+``` java
+ClickWebhook clickWebhook = dataHandler.fromJson(response.getMessage(), ClickWebhook.class);
 ```
