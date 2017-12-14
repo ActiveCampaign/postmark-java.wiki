@@ -1,4 +1,4 @@
-Postmark Java library allows you to easily retrieve Postmark [webhooks](https://postmarkapp.com/developer/webhooks/webhooks-overview) and convert these to objects you can use within your code.
+Postmark Java library allows you to easily retrieve Postmark [webhooks](https://postmarkapp.com/developer/webhooks/webhooks-overview) and convert these to objects you can use within your java application.
 
 In order to do that, we are going to share a simple example how to retrieve webhooks.
 
