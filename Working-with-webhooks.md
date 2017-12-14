@@ -12,6 +12,12 @@ HttpClient.ClientResponse response = client.execute(HttpClient.REQUEST_TYPES.GET
 Once you retrieved the content, all you need is to convert that response to appropriate object. 
 You need to make sure you are trying to convert single webhook object in response to an object, otherwise you will get error.
 
+For conversion, we will use DataHandler class of Postmark Java library.
+
+``` java
+DataHandler dataHandler = new DataHandler();
+``` 
+
 Retrieve Bounce webhook:
 
 ``` java
