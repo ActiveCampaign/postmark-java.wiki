@@ -41,3 +41,9 @@ Retrieve Click webhook:
 ``` java
 ClickWebhook clickWebhook = dataHandler.fromJson(response.getMessage(), ClickWebhook.class);
 ```
+
+Retrieve Inbound webhook:
+
+``` java
+InboundWebhook inboundWebhook = dataHandler.fromJson(response.getMessage(), InboundWebhook.class);
+```
