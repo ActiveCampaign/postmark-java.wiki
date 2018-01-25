@@ -37,7 +37,8 @@ BounceDump bounceDump = client.getBounceDump(bounceId);
 
 ``` java
 // activate a single bounce message
-client.activateBounce(bounceId);
+Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0).build("inactive",true));
+client.activateBounce(client.getBounce(bounceId));
 ```
 
 ``` java
