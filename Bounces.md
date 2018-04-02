@@ -1,5 +1,5 @@
-In order to manage bounces, there is many different options withing Postmark API client. 
-Check out the code examples on how to use the bounces API feature.
+In order to manage bounces, there are many different options within Postmark API client. 
+Check out the code examples on how to use the [bounces API](https://postmarkapp.com/developer/api/bounce-api) feature.
 
 For these API requests you will need to use a server API token. 
 Once you obtain it, you will need to use server API client.
