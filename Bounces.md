@@ -13,6 +13,8 @@ ApiClient client = Postmark.getApiClient(<server token>);
 DeliveryStats deliveryStats = client.getDeliveryStats();
 deliveryStats.getBounces().get(0).getName();
 ``` 
+List all the bounces:
+
 ``` java
 // retrieve a list of bounces
 Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
