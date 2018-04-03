@@ -26,6 +26,16 @@ Integer templateId = templates.getTemplates().get(0).getTemplateId();
 Template template = client.getTemplate(templateId);
 ``` 
 
+Get template by Alias
+
+``` java
+Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4));
+String templateAlias = templates.getTemplates().get(0).getAlias();
+
+// get template by Alias
+Template template = client.getTemplate(templateAlias);
+``` 
+
 Create new template
 
 ``` java
