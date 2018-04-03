@@ -115,7 +115,7 @@ message.setTemplateModel(modelString);
 MessageResponse response = client.deliverMessageWithTemplate(message);
 ```
 
-**Send email with template **
+**Send email with template**
 
 Model will be in this case provided as a Hash Map.
 
