@@ -102,3 +102,13 @@ model.put("name", "nameValue");
 message.setTemplateModel(model);
 MessageResponse response = client.deliverMessage(message);
 ``` 
+Send batch email with templates. 
+
+``` java
+ArrayList<TemplatedMessage> messages = new ArrayList<>();
+messages.add(new TemplatedMessage("igor@example.com", "tema@example.com", templateId));
+messages.add(new TemplatedMessage("igor@example.com", "milan@example.com", templateId));
+
+// send batch email with template
+ArrayList<MessageResponse> responses = client.deliverMessageWithTemplate(message);
+```
