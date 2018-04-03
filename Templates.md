@@ -99,7 +99,7 @@ TemplateValidation validation = client.validateTemplate(templateToValidate);
 System.out.println(validation.getHtmlBody().getContentIsValid());
 ```
 
-**Send email with template. **
+**Send email with template**
 
 Model will be in this case provided as a string.
 
@@ -115,7 +115,9 @@ message.setTemplateModel(modelString);
 MessageResponse response = client.deliverMessageWithTemplate(message);
 ```
 
-Send email with template. Model will be in this case provided as a Hash Map.
+**Send email with template **
+
+Model will be in this case provided as a Hash Map.
 
 ``` java
 TemplatedMessage message = new TemplatedMessage("igor@example.com", "tema@example.com");
