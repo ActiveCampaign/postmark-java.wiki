@@ -29,8 +29,7 @@ Template template = client.getTemplate(templateId);
 Get template by Alias
 
 ``` java
-Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4));
-String templateAlias = templates.getTemplates().get(0).getAlias();
+String templateAlias = "mytemplate"
 
 // get template by Alias
 Template template = client.getTemplate(templateAlias);
