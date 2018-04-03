@@ -84,7 +84,7 @@ String modelString = "{\"total\" : \"totalValue\"}";
 message.setTemplateModel(modelString);
 
 // send email with template
-MessageResponse response = client.deliverMessage(message);
+MessageResponse response = client.deliverMessageWithTemplate(message);
 ```
 
 Send email with template. Model will be in this case provided as a Hash Map.
