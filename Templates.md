@@ -48,7 +48,7 @@ template.setSubject("subject");
 BaseTemplate response = client.createTemplate(template);
 ```
 
-Update template
+Update template by ID
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -56,6 +56,17 @@ templateContent.setName("new name");
 
 // update template 
 BaseTemplate response = client.setTemplate(templateId, templateContent);
+```
+
+Update template by Alias
+
+``` java
+String templateAlias = "mytemplate"
+TemplateContent template = new TemplateContent();
+templateContent.setName("new name");
+
+// update template 
+BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 ```
 
 Delete template
