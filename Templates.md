@@ -15,7 +15,7 @@ Templates templates = client.getTemplates(Parameters.init().build("offset", 0).b
 templates.getTemplates().get(0).getName();
 ```
 
-Get template by ID
+**Get template by ID**
 
 ``` java
 Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4));
@@ -25,7 +25,7 @@ Integer templateId = templates.getTemplates().get(0).getTemplateId();
 Template template = client.getTemplate(templateId);
 ``` 
 
-Get template by Alias
+**Get template by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
@@ -34,7 +34,7 @@ String templateAlias = "mytemplate"
 Template template = client.getTemplate(templateAlias);
 ``` 
 
-Create new template
+**Create a new template**
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -47,7 +47,7 @@ template.setSubject("subject");
 BaseTemplate response = client.createTemplate(template);
 ```
 
-Update template by ID
+**Update template by ID**
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -57,7 +57,7 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateId, templateContent);
 ```
 
-Update template by Alias
+**Update template by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
@@ -68,20 +68,20 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 ```
 
-Delete template by ID
+**Delete template by ID**
 
 ``` java
 String response = client.deleteTemplate(templateId);
 ```
 
-Delete template by Alias
+**Delete template by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
 String response = client.deleteTemplate(templateAlias);
 ```
 
-Validate template
+**Validate template**
 
 ``` java
 TemplateToValidate templateToValidate = new TemplateToValidate();
@@ -99,7 +99,9 @@ TemplateValidation validation = client.validateTemplate(templateToValidate);
 System.out.println(validation.getHtmlBody().getContentIsValid());
 ```
 
-Send email with template. Model will be in this case provided as a string.
+**Send email with template. **
+
+Model will be in this case provided as a string.
 
 ``` java
 TemplatedMessage message = new TemplatedMessage("igor@example.com", "tema@example.com");
@@ -128,7 +130,7 @@ model.put("name", "nameValue");
 message.setTemplateModel(model);
 MessageResponse response = client.deliverMessage(message);
 ``` 
-Send batch email with templates. 
+**Send batch email with templates**
 
 ``` java
 ArrayList<TemplatedMessage> messages = new ArrayList<>();
