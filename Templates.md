@@ -110,5 +110,5 @@ messages.add(new TemplatedMessage("igor@example.com", "tema@example.com", templa
 messages.add(new TemplatedMessage("igor@example.com", "milan@example.com", templateId));
 
 // send batch email with template
-ArrayList<MessageResponse> responses = client.deliverMessageWithTemplate(message);
+ArrayList<MessageResponse> responses = client.deliverMessageWithTemplate(messages);
 ```
