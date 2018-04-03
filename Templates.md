@@ -69,10 +69,17 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 ```
 
-Delete template
+Delete template by ID
 
 ``` java
 String response = client.deleteTemplate(templateId);
+```
+
+Delete template by Alias
+
+``` java
+String templateAlias = "mytemplate"
+String response = client.deleteTemplate(templateAlias);
 ```
 
 Validate template
