@@ -5,8 +5,7 @@ Once you obtain it, you will need to use server API client.
 ApiClient client = Postmark.getApiClient(<server token>);
 ```
 
-
-Get list of available templates
+**Get list of available templates**
 
 ``` java
 // get list of templates
