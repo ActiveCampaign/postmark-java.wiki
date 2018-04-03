@@ -51,6 +51,22 @@ String response = client.verifyDomainSPF(domainId);
 System.out.println(response);
 ```
 
+Trigger DKIM verification for your domain
+
+``` java 
+// verify spf
+String response = client.verifyDomainDKIM(domainId);
+System.out.println(response);
+```
+
+Trigger Return Path verification for your domain
+
+``` java 
+// verify spf
+String response = client.verifyDomainReturnPath(domainId);
+System.out.println(response);
+```
+
 Trigger rotation of domain DKIM key.
 
 ``` java 
