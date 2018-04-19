@@ -1,4 +1,4 @@
-We noticed that there are cases when you might receive an com.fasterxml.jackson.databind.exc.InvalidFormatException error when using the library.
+We noticed that there are cases when you might receive an >_com.fasterxml.jackson.databind.exc.InvalidFormatException_ error when using the library.
 
 
 
