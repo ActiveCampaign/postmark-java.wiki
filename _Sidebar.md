@@ -18,5 +18,5 @@
 * [Trigger Inbound Rules](https://github.com/wildbit/postmark-java/wiki/Trigger-Inbound-Rules)
 * [Working With Webhooks](https://github.com/wildbit/postmark-java/wiki/Working-with-webhooks)
 * [Troubleshooting](https://github.com/wildbit/postmark-java/wiki/Troubleshooting)
-* [Known issues and how to resolve them]https://github.com/wildbit/postmark-java/wiki/Known-issues-and-how-to-resolve-them
+* [Known issues and how to resolve them](https://github.com/wildbit/postmark-java/wiki/Known-issues-and-how-to-resolve-them)
 
