@@ -1,4 +1,4 @@
-# Date format exception
+### Date format exception
 
 We noticed that there are cases when you might receive an  **com.fasterxml.jackson.databind.exc.InvalidFormatException** error when using the library.
 
