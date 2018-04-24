@@ -152,7 +152,7 @@ message.addAttachment("/Path/To/Your/File/file.pdf");
 MessageResponse response = client.deliverMessage(message);
 ``` 
 
-For more examples on how to add attachments, check out [email sending section.](https://github.com/wildbit/postmark-java/wiki/Email-sending).
+For more examples on how to add attachments, check out [email sending section](https://github.com/wildbit/postmark-java/wiki/Email-sending).
 
 **Send batch email with templates**
 
