@@ -132,6 +132,28 @@ model.put("name", "nameValue");
 message.setTemplateModel(model);
 MessageResponse response = client.deliverMessage(message);
 ``` 
+
+To send email with template and with attachments, you would do something like this:
+
+``` java
+TemplatedMessage message = new TemplatedMessage("igor@example.com", "tema@example.com");
+message.setTemplateId(templateId);
+
+// set model as HashMap
+HashMap model = new HashMap<String, Object>();
+model.put("product_name", "hey product");
+model.put("total", "totalValue");
+model.put("name", "nameValue");
+
+message.setTemplateModel(model);
+message.addAttachment("test.txt","text content will go here","application/txt");
+message.addAttachment("/Path/To/Your/File/file.pdf");
+
+MessageResponse response = client.deliverMessage(message);
+``` 
+
+For more examples on how to add attachments, check out [email sending section.](https://github.com/wildbit/postmark-java/wiki/Email-sending).
+
 **Send batch email with templates**
 
 ``` java
