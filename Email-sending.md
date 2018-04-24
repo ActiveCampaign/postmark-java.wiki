@@ -63,7 +63,7 @@ client.deliverMessage(message);
 
 ## Sending a message with attachments
 
-In order to send emails with attachments, all you need to do is specify a path where your attachment can be found. Everything else will be handled by the library.
+In order to send emails with attachments, all you need to do is specify a path where file you plan to attach can be found. Everything else will be handled by the library.
 
 ``` java
 // Deliver message with attachments, parameters are file paths
