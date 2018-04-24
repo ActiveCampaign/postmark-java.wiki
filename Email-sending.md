@@ -72,7 +72,32 @@ message.addAttachment("/Path/To/Your/File/file.pdf");
 client.deliverMessage(message);
 ```
 
-If you don't want to use files to add attachments, but rather add attachments on the fly, you could do the following:
+If you don't want to use files to add attachments, but rather add attachments on the fly, you could do one of the following.
+
+If you want to use simple way with adding String content:
+
+``` java
+// Deliver message with attachments, parameter is HashMap of Name, Content and ContentType
+message = new Message("igor@wildbit.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
+
+message.addAttachment("test.txt","text content will go here","application/text");
+client.deliverMessage(message);
+```
+
+If you want to add Byte content:
+
+``` java
+// Deliver message with attachments - from bytes reading file
+File file = new File("/Users/igor/test.pdf");
+byte[] byteContent = new byte[(int) file.length()];
+FileInputStream fis = new FileInputStream(file);
+fis.read(byteContent);
+fis.close();
+        
+message.addAttachment("test.pdf",byteContent,"application/pdf");
+```
+
+Or if you want to have full control of adding attachment:
 
 ``` java
 // Deliver message with attachments, parameter is HashMap of Name, Content and ContentType
