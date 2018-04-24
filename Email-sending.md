@@ -66,7 +66,7 @@ client.deliverMessage(message);
 In order to send emails with attachments, all you need to do is specify a path where file you plan to attach can be found. Everything else will be handled by the library.
 
 ``` java
-// Deliver message with attachments, parameters are file paths
+// Deliver message with attachments, parameter is file path
 message = new Message("ibalosh@gmail.com", "natalie@example.com", "Hello from Postmark with attachment", "Hello body");
 message.addAttachment("/Path/To/Your/File/file.pdf");
 client.deliverMessage(message);
@@ -75,7 +75,7 @@ client.deliverMessage(message);
 If you don't want to use files to add attachments, but rather add attachments on the fly, you could do the following:
 
 ``` java
-// Deliver message with attachments, parameters are file paths
+// Deliver message with attachments, parameter is HashMap of Name, Content and ContentType
 message = new Message("igor@wildbit.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
 
 HashMap<String,String> attachment = new HashMap<>();
