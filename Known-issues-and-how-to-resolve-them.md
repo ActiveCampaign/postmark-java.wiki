@@ -18,7 +18,8 @@ If you experience an error which looks something like one below, you are probabl
 at org.glassfish.jersey.internal.inject.Injections.lambda$lookupInjectionManagerFactory(Injections.java:98)
 at java.util.Optional.orElseThrow(Optional.java:290)
 at org.glassfish.jersey.internal.inject.Injections.lookupInjectionManagerFactory(Injections.java:98)
-at org.glassfish.jersey.internal.inject.Injections.createInjectionManager(Injections.java:68)```
+at org.glassfish.jersey.internal.inject.Injections.createInjectionManager(Injections.java:68)
+```
 
 The error is caused by mismatch betwen Jersey client version, and one of solutions from [https://stackoverflow.com/questions/44088493/jersey-stopped-working-with-injectionmanagerfactory-not-found](here) could help resolve it.
 
