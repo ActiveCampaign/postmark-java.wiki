@@ -27,7 +27,7 @@ at org.glassfish.jersey.internal.inject.Injections.lookupInjectionManagerFactory
 at org.glassfish.jersey.internal.inject.Injections.createInjectionManager(Injections.java:68)
 ```
 
-The error is caused by mismatch betwen Jersey client version, and one of solutions from (here)[https://stackoverflow.com/questions/44088493/jersey-stopped-working-with-injectionmanagerfactory-not-found] could help resolve it.
+The error is caused by mismatch betwen Jersey client version, and one of solutions from [here](https://stackoverflow.com/questions/44088493/jersey-stopped-working-with-injectionmanagerfactory-not-found) could help resolve it.
 
 Based on that article, one of our users resolved it by adding following dependency to pom.xml
 
