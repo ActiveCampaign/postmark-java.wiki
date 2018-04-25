@@ -9,3 +9,26 @@ Error could look something like this:
 The reason why you would see this error is since older versions of [Jackson](https://github.com/FasterXML/jackson) library have a problem with parsing [fractional timezones](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.9.2).
 
 The issue was fixed in version 2.9.2. Make sure that you are using up to date version of Jackson, and you should not see this issue. Postmark Java library is using newer version in it's pom.xml, but you might have a reference to Jackson in one of your pom files too. Double check version when trying out the library. 
+
+### InjectionManagerFactory error
+
+If you experience an error which looks something like one below, you are probably using library which is using Jersey (http client):
+
+`java.lang.IllegalStateException: InjectionManagerFactory not found.
+at org.glassfish.jersey.internal.inject.Injections.lambda$lookupInjectionManagerFactory(Injections.java:98)
+at java.util.Optional.orElseThrow(Optional.java:290)
+at org.glassfish.jersey.internal.inject.Injections.lookupInjectionManagerFactory(Injections.java:98)
+at org.glassfish.jersey.internal.inject.Injections.createInjectionManager(Injections.java:68)`
+
+The error is caused by mismatch betwen Jersey client version, and one of solutions from [https://stackoverflow.com/questions/44088493/jersey-stopped-working-with-injectionmanagerfactory-not-found](here) could help resolve it.
+
+One of our users resolved it by adding following dependency to pom.xml
+
+`<dependency>
+ <groupId>org.glassfish.jersey.inject</groupId>
+ <artifactId>jersey-hk2</artifactId>
+ <version>2.27</version>
+</dependency>`
+
+
+
