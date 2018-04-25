@@ -24,11 +24,12 @@ The error is caused by mismatch betwen Jersey client version, and one of solutio
 
 One of our users resolved it by adding following dependency to pom.xml
 
-`<dependency>
+```
+<dependency>
  <groupId>org.glassfish.jersey.inject</groupId>
  <artifactId>jersey-hk2</artifactId>
  <version>2.27</version>
-</dependency>`
-
+</dependency>
+```
 
 
