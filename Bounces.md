@@ -1,3 +1,6 @@
+In order to manage bounces, there are many different options within Postmark API client. 
+Check out the code examples on how to use the [bounces API](https://postmarkapp.com/developer/api/bounce-api) feature.
+
 For these API requests you will need to use a server API token. 
 Once you obtain it, you will need to use server API client.
 
@@ -5,53 +8,43 @@ Once you obtain it, you will need to use server API client.
 ApiClient client = Postmark.getApiClient(<server token>);
 ```
 
-**Get delivery stats**
-
 ``` java
-// get delivery stats
+// retrieve delivery stats
 DeliveryStats deliveryStats = client.getDeliveryStats();
-
-// get name of the first template in the list
 deliveryStats.getBounces().get(0).getName();
-```
-
-**Get list of available bounces**
-
-``` java
-// get list of bounces
-Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
-
-// get name of the first bounce in the list
-bounces.getBounces().get(0).getName()
-```
-
-**Get bounce by ID**
+``` 
+List all the bounces:
 
 ``` java
+// retrieve a list of bounces
 Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
+bounces.getBounces().get(0).getBouncedAt();
+```
 
-// get bounce by ID
-Integer bounceId = bounces.get(0).getId();
+``` java
+
+// retrieve first bounce from bounce list and it's id
+Bounces bounces client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
+Integer bounceId = bounces.getBounces().get(0).getId()
+
+// retrieve a single bounce by bounce ID
 Bounce bounce = client.getBounce(bounceId);
-``` 
-
-**Get bounce dump**
-
-``` java
-// get bounce dump by bounce ID
-BounceDump bounceDump = client.getBounceDump(bounceId);
-``` 
-
-**Activate bounced message**
-
-``` java
-String bounceActivate = client.activateBounce(bounceId);
-System.out.println(bounceActivate);
+System.out.println(bounce.getDescription());
 ```
 
-**Bounce tags**
+``` java
+// retrieve a single bounce dump
+BounceDump bounceDump = client.getBounceDump(bounceId);
+```
 
 ``` java
+// activate a single bounce message
+Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0).build("inactive",true));
+client.activateBounce(bounces.getBounces().get(0).getId());
+```
+
+``` java
+// retrieve a list of all bounce tags
 ArrayList<String> bounceTags = client.getBounceTags();
-String tag = bounceTags.get(0);
+System.out.println(bounceTags);
 ```
