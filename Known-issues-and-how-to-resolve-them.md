@@ -39,4 +39,20 @@ Based on that article, one of our users resolved it by adding following dependen
 </dependency>
 ```
 
+### Using old version of Jersey (1.x) in your project
+
+In case you are using old version of Jersey in your project, you might get errors like.
+
+```java.lang.NoClassDefFoundError: javax/ws/rs/core/MultivaluedHashMap``` 
+
+Our library is using version 2.x.
+
+To resolve this issue, you could modify two of our classes to make it work. It should not be too difficult to port the library. 
+
+Check out an example at branch:
+
+https://github.com/wildbit/postmark-java/tree/jersey-1.x
+
+(to make it work, Postmark.java and HttpClient.java libraries needed to be modified.)
+
 
