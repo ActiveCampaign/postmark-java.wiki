@@ -34,6 +34,20 @@ message.setTag("testTag");
 client.deliverMessage(message);
 ```
 
+## Sending a message with metadata
+
+``` java
+Message message = new Message("from@example.com", "chris@example.com", "Hello from Postmark! with tag", "Hello body");
+
+HashMap<String,String> metadata = new HashMap<String, String>();
+metadata.put("test_field1","test_value");
+
+message.setMetadata(metadata);
+message.addMetadata("test_field2","test_value");
+
+client.deliverMessage(message);
+```
+
 ## Sending a message with open tracking enabled
 
 ``` java
