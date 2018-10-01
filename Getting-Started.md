@@ -18,6 +18,6 @@ Message message = new Message(<sender signature>, "igor@example.com", "Hello fro
 MessageResponse response = client.deliverMessage(message);
 ```
 
-Please note that in in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
+Please note that in in the code example above you need to change `<server token>` to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
 
 Next, we will check out more advanced sending techniques and other API features. Check out our wiki pages sidebar for details.
