@@ -8,6 +8,7 @@
 * [Email sending](https://github.com/wildbit/postmark-java/wiki/Email-sending)
 * [Bounces](https://github.com/wildbit/postmark-java/wiki/Bounces)
 * [Templates](https://github.com/wildbit/postmark-java/wiki/Templates)
+* [Templates Push](https://github.com/wildbit/postmark-java/wiki/Templates-pushes)
 * [Server](https://github.com/wildbit/postmark-java/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark-java/wiki/Servers)
 * [Messages](https://github.com/wildbit/postmark-java/wiki/Messages)
