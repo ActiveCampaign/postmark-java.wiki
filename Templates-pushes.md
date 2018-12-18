@@ -16,10 +16,10 @@ Integer destinationServerId = 2;
 TemplatesPushRequest pushRequest = new TemplatesPushRequest(sourceServerId,destinationServerId, true);
 
 // push templates
-TemplatesPush push = accountClient.pushTemplates(pushRequest);
+TemplatesPush templatesPush = accountClient.pushTemplates(pushRequest);
 
-System.out.println(push.getTotalCount());
-System.out.println(push.getTemplates().get(0).getAction());
-System.out.println(push.getTemplates().get(0).getAlias());
-System.out.println(push.getTemplates().get(0).getName());
+System.out.println(templatesPush.getTotalCount());
+System.out.println(templatesPush.getTemplates().get(0).getAction());
+System.out.println(templatesPush.getTemplates().get(0).getAlias());
+System.out.println(templatesPush.getTemplates().get(0).getName());
 ```
