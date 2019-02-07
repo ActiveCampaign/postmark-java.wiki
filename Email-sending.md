@@ -204,7 +204,7 @@ messages.add(new Message("from@example.com", "artem@example.com", "Hello from Po
 // Deliver messages by batch
 ArrayList<MessageResponse> responses = client.deliverMessage(messages);
 ``` 
-
+**Please note** that the delivering email in batches will return a 200-level HTTP status, even when validation for individual messages may fail. Users of this endpoint should check the response for each message in the response from our API.
 
 
        
