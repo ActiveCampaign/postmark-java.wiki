@@ -15,10 +15,10 @@ Templates templates = client.getTemplates(Parameters.init().build("offset", 0).b
 // get name of the first template in the list
 templates.getTemplates().get(0).getName();
 ```
-Get list of template layouts
+To get a list of template layouts, you can filter by Layout type.
 
 ``` java
-Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4).build("templateType",TemplateTypes.Standard.value));
+Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4).build("templateType",TemplateTypes.Layout.value));
 
 // get name of the first template in the list
 templates.getTemplates().get(0).getName();
