@@ -16,7 +16,7 @@ Templates templates = client.getTemplates(Parameters.init().build("offset", 0).b
 templates.getTemplates().get(0).getName();
 ```
 
-Get list of templates connected to certain layoutTemplate.
+Get list of templates connected to certain Layout template.
 
 ``` java
 Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4).build("layoutTemplate", "layout-basic"));
