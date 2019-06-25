@@ -57,6 +57,20 @@ template.setSubject("subject");
 BaseTemplate response = client.createTemplate(template);
 ```
 
+**Create a new template layout**
+
+``` java
+TemplateContent template = new TemplateContent();
+template.setTemplateType(TemplateTypes.Layout);
+template.setHtmlBody("test {{{@content}}} html");
+template.setTextBody("test {{{@content}}} text");
+template.setName("name");
+template.setSubject("subject");
+
+// create a new template
+BaseTemplate response = client.createTemplate(template);
+```
+
 **Update template by ID**
 
 ``` java
