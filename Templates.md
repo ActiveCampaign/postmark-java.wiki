@@ -134,6 +134,24 @@ TemplateValidation validation = client.validateTemplate(templateToValidate);
 System.out.println(validation.getHtmlBody().getContentIsValid());
 ```
 
+**Validate layout**
+
+``` java
+TemplateToValidate templateToValidate = new TemplateToValidate();
+templateToValidate.setTemplateType(TemplateTypes.Layout);
+templateToValidate.setHtmlBody("Text body {{#company}}test{{/company}} {{{@content}}}");
+templateToValidate.setTextBody("<html><head></head><body>{{#company}}{{name}}{{/company}} test {{{@content}}}</body></html>");
+
+// set model as HashMap
+HashMap renderModel = new HashMap<String, Object>();
+renderModel.put("userName", "bobby joe");
+templateToValidate.setTestRenderModel(renderModel);
+
+// validate template
+TemplateValidation validation = client.validateTemplate(templateToValidate);
+System.out.println(validation.getHtmlBody().getContentIsValid());
+```
+
 **Send email with template**
 
 Model will be in this case provided as a string.
