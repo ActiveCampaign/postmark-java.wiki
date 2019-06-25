@@ -7,15 +7,17 @@ ApiClient client = Postmark.getApiClient(<server token>);
 
 **Get list of available templates**
 
+Get list of templates
+
 ``` java
-// get list of templates
 Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4));
 
 // get name of the first template in the list
 templates.getTemplates().get(0).getName();
 ```
+Get list of template layouts
 
-// get list of template layouts
+``` java
 Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4).build("templateType",TemplateTypes.Standard.value));
 
 // get name of the first template in the list
