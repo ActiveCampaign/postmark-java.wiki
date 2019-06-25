@@ -46,7 +46,7 @@ Integer templateId = templates.getTemplates().get(0).getTemplateId();
 Template template = client.getTemplate(templateId);
 ``` 
 
-**Get template by Alias**
+**Get template or layout by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
@@ -78,7 +78,7 @@ template.setTextBody("test {{{@content}}} text");
 template.setName("name");
 template.setSubject("subject");
 
-// create a new template
+// create a new layout
 BaseTemplate response = client.createTemplate(template);
 ```
 
@@ -92,7 +92,7 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateId, templateContent);
 ```
 
-**Update template by Alias**
+**Update template or layout by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
@@ -109,7 +109,7 @@ BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 String response = client.deleteTemplate(templateId);
 ```
 
-**Delete template by Alias**
+**Delete template or layout by Alias**
 
 ``` java
 String templateAlias = "mytemplate"
