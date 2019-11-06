@@ -14,6 +14,12 @@ Webhooks webhooks = client.getWebhooks();
 webhooks.getWebhooks().get(0).getUrl();
 ```
 
+To retrieve webhooks per stream:
+
+``` java
+Webhooks webhooks = client.getWebhooks(Parameters.init().build("messageStream", "outbound"));
+```
+
 **Get webhook by ID**
 
 ``` java
