@@ -33,7 +33,11 @@ Webhook webhook = client.getWebhook(webhookId);
 **Create a new webhook**
 
 ``` java
-Webhook webhookToCreate = client.createWebhook(new Webhook("http://example.com", new WebhookTriggers(true, true)));
+WebhookTriggers triggers = new WebhookTriggers();
+triggers.setBounce(new BounceWebhookTrigger(true));
+triggers.setClick(new WebhookTrigger(true));
+
+Webhook webhookToCreate = client.createWebhook(new Webhook("http://example.com", triggers));
 
 // create a new webhook
 Webhook response = client.createWebhook(webhookToCreate);
