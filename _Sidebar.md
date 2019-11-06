@@ -11,6 +11,7 @@
 * [Templates Push](https://github.com/wildbit/postmark-java/wiki/Templates-pushes)
 * [Server](https://github.com/wildbit/postmark-java/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark-java/wiki/Servers)
+* [Webhooks](https://github.com/wildbit/postmark-java/wiki/Webhooks)
 * [Messages](https://github.com/wildbit/postmark-java/wiki/Messages)
 * [Domains](https://github.com/wildbit/postmark-java/wiki/Domains)
 * [Sender Signatures](https://github.com/wildbit/postmark-java/wiki/Senders)
