@@ -42,9 +42,3 @@ BounceDump bounceDump = client.getBounceDump(bounceId);
 Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0).build("inactive",true));
 client.activateBounce(bounces.getBounces().get(0).getId());
 ```
-
-``` java
-// retrieve a list of all bounce tags
-ArrayList<String> bounceTags = client.getBounceTags();
-System.out.println(bounceTags);
-```
