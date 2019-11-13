@@ -125,6 +125,22 @@ attachment.put("ContentType", "text");
 client.deliverMessage(message);
 ```
 
+## Sending a message with inline images
+
+To send a message with inline images, the process is similar to the one when sending email with attachments.
+Only thing you will need to worry about is to add `ContentId` to the attachment images. Once you do that you will be able to reference in your html body to the image you added as attachment and show it inline.
+
+Check the code example for details:
+
+``` java
+String htmlBody = "<!DOCTYPE html><html><body><p>Hello world <img src=\"cid:image.jpg\"/></a></p></body></html>";
+
+Message message = new Message("igor@example.com", "john@example.com", "Hello there", htmlBody);
+message.addAttachment("/Users/bash/Documents/Temp/yourImageFile.jpg");
+Map<String,String> attachment = message.getAttachments().get(0);
+attachment.put("ContentId", "cid:image.jpg");
+client.deliverMessage(message);
+```
 
 ## Sending a message with custom headers
 
