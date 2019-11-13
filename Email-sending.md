@@ -136,7 +136,7 @@ Check the code example for details:
 String htmlBody = "<!DOCTYPE html><html><body><p>Hello world <img src=\"cid:image.jpg\"/></a></p></body></html>";
 
 Message message = new Message("igor@example.com", "john@example.com", "Hello there", htmlBody);
-message.addAttachment("/Users/bash/Documents/Temp/yourImageFile.jpg");
+message.addAttachment("/Users/yourusername/Documents/Temp/yourImageFile.jpg");
 Map<String,String> attachment = message.getAttachments().get(0);
 attachment.put("ContentId", "cid:image.jpg");
 client.deliverMessage(message);
