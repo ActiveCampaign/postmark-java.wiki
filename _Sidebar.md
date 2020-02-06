@@ -16,6 +16,7 @@
 * [Domains](https://github.com/wildbit/postmark-java/wiki/Domains)
 * [Sender Signatures](https://github.com/wildbit/postmark-java/wiki/Senders)
 * [Stats](https://github.com/wildbit/postmark-java/wiki/Stats)
+* [Suppressions](https://github.com/wildbit/postmark-java/wiki/Suppressions)
 * [Trigger Inbound Rules](https://github.com/wildbit/postmark-java/wiki/Trigger-Inbound-Rules)
 * [Working With Webhooks](https://github.com/wildbit/postmark-java/wiki/Working-with-webhooks)
 * [Troubleshooting](https://github.com/wildbit/postmark-java/wiki/Troubleshooting)
