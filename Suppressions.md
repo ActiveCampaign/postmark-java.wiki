@@ -8,32 +8,29 @@ Once you obtain it, you will need to use server API client.
 ApiClient client = Postmark.getApiClient(<server token>);
 ```
 
-## List all the bounces:
+List all the suppressions:
 
 ``` java
-// retrieve a list of bounces
-Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
-bounces.getBounces().get(0).getBouncedAt();
+String messageStream = "outbound";
+Suppressions suppressions = client.getSuppressions(messageStream);
+
+for (Suppression s: suppressions.getSuppressions()) {
+ System.out.println(s.getEmailAddress());
+}
 ```
 
+Create suppressions:
+
 ``` java
-
-// retrieve first bounce from bounce list and it's id
-Bounces bounces client.getBounces(Parameters.init().build("count", 1).build("offset", 0));
-Integer bounceId = bounces.getBounces().get(0).getId()
-
-// retrieve a single bounce by bounce ID
-Bounce bounce = client.getBounce(bounceId);
-System.out.println(bounce.getDescription());
+String messageStream = "outbound";
+String[] addresses = { "nothing+test@wildbit.com", "nothing+test2@wildbit.com"};
+SuppressionStatuses createStatuses = client.createSuppressions(messageStream, new SuppressionEntries(addresses));
 ```
 
-``` java
-// retrieve a single bounce dump
-BounceDump bounceDump = client.getBounceDump(bounceId);
-```
+Delete suppressions:
 
 ``` java
-// activate a single bounce message
-Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0).build("inactive",true));
-client.activateBounce(bounces.getBounces().get(0).getId());
+String messageStream = "outbound";
+String[] addresses = { "nothing+test@wildbit.com", "nothing+test2@wildbit.com"};
+SuppressionStatuses deleteStatuses = client.deleteSuppressions(messageStream, new SuppressionEntries(addresses));
 ```
