@@ -23,7 +23,7 @@ Create suppressions:
 
 ``` java
 String messageStream = "outbound";
-String[] addresses = { "nothing+test@wildbit.com", "nothing+test2@wildbit.com"};
+String[] addresses = { "john.smith@example.com", "michael@example.com"};
 SuppressionStatuses createStatuses = client.createSuppressions(messageStream, new SuppressionEntries(addresses));
 ```
 
@@ -31,6 +31,6 @@ Delete suppressions:
 
 ``` java
 String messageStream = "outbound";
-String[] addresses = { "nothing+test@wildbit.com", "nothing+test2@wildbit.com"};
+String[] addresses = { "john.smith@example.com", "michael@example.com"};
 SuppressionStatuses deleteStatuses = client.deleteSuppressions(messageStream, new SuppressionEntries(addresses));
 ```
