@@ -5,7 +5,7 @@ Once you obtain it, you will need to use server API client.
 ApiClient client = Postmark.getApiClient(<server token>);
 ```
 
-**Get list of available templates and layouts**
+## Get list of available templates and layouts
 
 Get list of templates and layouts 
 
@@ -36,7 +36,7 @@ templates.getTemplates().get(0).getName();
 ```
 
 
-**Get template by ID**
+## Get template by ID
 
 ``` java
 Templates templates = client.getTemplates(Parameters.init().build("offset", 0).build("count", 4));
@@ -55,7 +55,7 @@ String templateAlias = "mytemplate"
 Template template = client.getTemplate(templateAlias);
 ``` 
 
-**Create a new template**
+## Create a new template
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -82,7 +82,7 @@ template.setSubject("subject");
 BaseTemplate response = client.createTemplate(template);
 ```
 
-**Update template by ID**
+## Update template by ID
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -92,7 +92,7 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateId, templateContent);
 ```
 
-**Update template or layout by Alias**
+## Update template or layout by Alias
 
 ``` java
 String templateAlias = "mytemplate"
@@ -103,7 +103,7 @@ templateContent.setName("new name");
 BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 ```
 
-**Delete template by ID**
+## Delete template by ID
 
 ``` java
 String response = client.deleteTemplate(templateId);
@@ -116,7 +116,7 @@ String templateAlias = "mytemplate"
 String response = client.deleteTemplate(templateAlias);
 ```
 
-**Validate template**
+## Validate template
 
 ``` java
 TemplateToValidate templateToValidate = new TemplateToValidate();
@@ -134,7 +134,7 @@ TemplateValidation validation = client.validateTemplate(templateToValidate);
 System.out.println(validation.getHtmlBody().getContentIsValid());
 ```
 
-**Validate layout**
+## Validate layout
 
 ``` java
 TemplateToValidate templateToValidate = new TemplateToValidate();
@@ -152,7 +152,7 @@ TemplateValidation validation = client.validateTemplate(templateToValidate);
 System.out.println(validation.getHtmlBody().getContentIsValid());
 ```
 
-**Send email with template**
+## Send email with template
 
 Model will be in this case provided as a string.
 
@@ -168,7 +168,7 @@ message.setTemplateModel(modelString);
 MessageResponse response = client.deliverMessageWithTemplate(message);
 ```
 
-**Send email with template**
+## Send email with template and model
 
 Model will be in this case provided as a Hash Map.
 
@@ -207,7 +207,23 @@ MessageResponse response = client.deliverMessage(message);
 
 For more examples on how to add attachments, check out [email sending section](https://github.com/wildbit/postmark-java/wiki/Email-sending).
 
-**Send batch email with templates**
+
+## Send email with template with inline attachment
+
+To send a template with inline images, the process is similar to the one when sending template with attachments.
+
+Only thing you will need to worry about is to add `ContentId` to the attachment images and to have that same content id within template you are sending. In the template html body you should have piece of code that looks something like `<img src=\"cid:image.jpg\"/>`. This would be the content id in your html body in the template.
+
+Once you have that you will be able to make a reference between your template html body and the image you added as attachment and show it inline in the emails you send.
+
+Check the code example for details:
+
+``` java
+TemplatedMessage message = new TemplatedMessage("igor@example.com", "john@example.com", "welcome-email");
+message.addAttachment("/Users/yourusername/Documents/Temp/yourImageFile.jpg", "cid:image.jpg");
+client.deliverMessageWithTemplate(message);
+
+## Send batch email with templates
 
 ``` java
 ArrayList<TemplatedMessage> messages = new ArrayList<>();
