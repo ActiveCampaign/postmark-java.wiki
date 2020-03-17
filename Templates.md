@@ -46,7 +46,7 @@ Integer templateId = templates.getTemplates().get(0).getTemplateId();
 Template template = client.getTemplate(templateId);
 ``` 
 
-**Get template or layout by Alias**
+## Get template or layout by Alias
 
 ``` java
 String templateAlias = "mytemplate"
@@ -68,7 +68,7 @@ template.setSubject("subject");
 BaseTemplate response = client.createTemplate(template);
 ```
 
-**Create a new template layout**
+## Create a new template layout
 
 ``` java
 TemplateContent template = new TemplateContent();
@@ -109,7 +109,7 @@ BaseTemplate response = client.setTemplate(templateAlias, templateContent);
 String response = client.deleteTemplate(templateId);
 ```
 
-**Delete template or layout by Alias**
+## Delete template or layout by Alias
 
 ``` java
 String templateAlias = "mytemplate"
@@ -222,6 +222,7 @@ Check the code example for details:
 TemplatedMessage message = new TemplatedMessage("igor@example.com", "john@example.com", "welcome-email");
 message.addAttachment("/Users/yourusername/Documents/Temp/yourImageFile.jpg", "cid:image.jpg");
 client.deliverMessageWithTemplate(message);
+```
 
 ## Send batch email with templates
 
