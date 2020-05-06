@@ -21,7 +21,7 @@ OutboundMessageDetails message = client.getMessageDetails(messageId);
 System.out.println(message.getReceivedAt());
 ```
 
-Retriveve single message dump content.
+Retrieve single message details with parameters when message is too big.
 
 By default, within the Postmark UI and via Messages API we will truncate the size of the returned message raw source if message is too big.
 
