@@ -23,6 +23,19 @@ System.out.println(message.getReceivedAt());
 
 Retriveve single message dump content.
 
+By default, within the Postmark UI and via Messages API we will truncate the size of the returned message raw source if message is too big.
+
+If the base64 has been truncated, then you can instead use our API to get the full raw source containing full attachment data with the following query parameter:
+
+``` java
+// outbound message details
+Parameters parameters = new Parameters().build("includeMessageContent", "Full");
+OutboundMessageDetails message = client.getMessageDetails(messageId,parameters);
+System.out.println(message.getReceivedAt());
+```
+
+Retriveve single message dump content.
+
 ``` java
 // outbound message dump
 OutboundMessageDump messageDump = client.getMessageDump(messageId);
