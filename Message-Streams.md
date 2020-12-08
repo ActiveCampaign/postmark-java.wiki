@@ -30,3 +30,26 @@ stream.setDescription("Igor bulker is now really");
 stream.setSubscriptionManagementConfiguration(new SubscriptionManagementConfiguration("Custom"));
 MessageStream response = client.setMessageStream("bulk", stream);
 ```
+
+Create message stream
+
+``` java
+MessageStream streamToCreate = new MessageStream("bulker11","bulk name", "description", "Broadcasts", new SubscriptionManagementConfiguration());
+
+MessageStream streamResponse = client.createMessageStream(streamToCreate);
+System.out.println(streamResponse.getName());
+```
+
+Archive message stream
+
+``` java
+MessageStreamArchiveResponse response = client.archiveMessageStream("bulk");
+```
+
+
+Unarchive message stream
+
+``` java
+MessageStreamUnarchiveResponse response = client.unarchiveMessageStream("bulk");
+```
+
