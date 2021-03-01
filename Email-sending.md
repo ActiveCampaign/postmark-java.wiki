@@ -34,6 +34,13 @@ message.setTag("testTag");
 client.deliverMessage(message);
 ```
 
+## Sending a message with custom from name
+
+``` java
+Message message = new Message("\"John & Smith, LLC\" from@example.com", "chris@example.com", "Hello from Postmark! with tag", "Hello body");
+client.deliverMessage(message);
+```
+
 ## Sending a message with metadata
 
 ``` java
