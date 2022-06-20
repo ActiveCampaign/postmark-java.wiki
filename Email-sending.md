@@ -1,4 +1,4 @@
-With [Postmark](https://postmarkapp.com/) you can send email super easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/wildbit/postmark-java/wiki/Getting-Started).
+With [Postmark](https://postmarkapp.com/) you can send email super easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/ActiveCampaign/postmark-java/wiki/Getting-Started).
 
 To send a simple email, all you need is to create a mail message object, retrieve Postmark API client and send the message. You can validate the message by validating result of MessageResponse class.
 
@@ -99,7 +99,7 @@ If you want to use simple way with adding String content:
 
 ``` java
 // Deliver message with attachments, parameter is HashMap of Name, Content and ContentType
-message = new Message("igor@wildbit.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
+message = new Message("igor@ActiveCampaign.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
 
 message.addAttachment("test.txt","text content will go here","application/text");
 client.deliverMessage(message);
@@ -122,7 +122,7 @@ Or if you want to have full control of adding attachment:
 
 ``` java
 // Deliver message with attachments, parameter is HashMap of Name, Content and ContentType
-message = new Message("igor@wildbit.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
+message = new Message("igor@ActiveCampaign.com", "chris@example.com", "Hello from Postmark with attachment", "Hello body");
 
 HashMap<String,String> attachment = new HashMap<>();
 attachment.put("Name", "filename.txt");
