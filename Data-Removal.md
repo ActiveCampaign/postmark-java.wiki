@@ -17,7 +17,7 @@ System.out.println(dataRemovalStatus.getId());
 **Retrieve data removal status**
 
 ``` java
-dataRemovalStatus = accountClient.getDataRemovalStatus(1);
+DataRemovalStatus dataRemovalStatus = accountClient.getDataRemovalStatus(1);
 System.out.println(dataRemovalStatus.getStatus());
 System.out.println(dataRemovalStatus.getId());
 ``` 
