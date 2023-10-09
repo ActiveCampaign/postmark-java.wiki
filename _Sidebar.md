@@ -18,6 +18,7 @@
 * [Sender Signatures](https://github.com/ActiveCampaign/postmark-java/wiki/Senders)
 * [Stats](https://github.com/ActiveCampaign/postmark-java/wiki/Stats)
 * [Suppressions](https://github.com/ActiveCampaign/postmark-java/wiki/Suppressions)
+* [Data Remoal](https://github.com/ActiveCampaign/postmark-java/wiki/Data-Removal)
 * [Trigger Inbound Rules](https://github.com/ActiveCampaign/postmark-java/wiki/Trigger-Inbound-Rules)
 * [Working With Webhooks](https://github.com/ActiveCampaign/postmark-java/wiki/Working-with-webhooks)
 * [Troubleshooting](https://github.com/ActiveCampaign/postmark-java/wiki/Troubleshooting)
