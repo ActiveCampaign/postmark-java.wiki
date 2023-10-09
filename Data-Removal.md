@@ -5,44 +5,19 @@ Once you obtain it, you will need to use account API client.
 AccountApiClient client = Postmark.getAccountApiClient(<account token>);
 ```
 
-Get server by ID
+Create a Data removal request
 
 ``` java
-// get server id from list of servers
-Integer serverId = client.getServers(Parameters.init().build("count", 5).build("offset", 0)).getServers().get(0).getId();
-
-// get server by id
-Server server = client.getServers(serverId);
-System.out.println(server.getName());
-``` 
-Create server
-
-``` java
-server = new Server();
-server.setName("NewServerName");
-
-// create server
-server = client.createServer(server);
+DataRemoval dataRemoval = new DataRemoval("requestedBy@example.com", "requestedFor@example.com", false);
+DataRemovalStatus dataRemovalStatus = accountClient.requestDataRemoval(dataRemoval);
+System.out.println(dataRemovalStatus.getStatus());
+System.out.println(dataRemovalStatus.getId());
 ``` 
 
-Update server
+Retrieve data removal status
 
 ``` java
-server = new Server();
-server.setName("CompletelyNewName");
-
-// set server
-server = client.setServer(serverId, server);
-``` 
-
-Get list of servers
-
-``` java
-Servers servers = client.getServers(Parameters.init().build("count", 5).build("offset", 0));
-System.out.println(servers.getServers().get(0).getColor());
-``` 
-Delete a server
-
-``` java
-String response = client.deleteServer(serverId);
+dataRemovalStatus = accountClient.getDataRemovalStatus(1);
+System.out.println(dataRemovalStatus.getStatus());
+System.out.println(dataRemovalStatus.getId());
 ``` 
