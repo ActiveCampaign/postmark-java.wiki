@@ -5,7 +5,7 @@ Once you obtain it, you will need to use account API client.
 AccountApiClient client = Postmark.getAccountApiClient(<account token>);
 ```
 
-Create a Data removal request
+**Create a Data removal request**
 
 ``` java
 DataRemoval dataRemoval = new DataRemoval("requestedBy@example.com", "requestedFor@example.com", false);
@@ -14,7 +14,7 @@ System.out.println(dataRemovalStatus.getStatus());
 System.out.println(dataRemovalStatus.getId());
 ``` 
 
-Retrieve data removal status
+**Retrieve data removal status**
 
 ``` java
 dataRemovalStatus = accountClient.getDataRemovalStatus(1);
